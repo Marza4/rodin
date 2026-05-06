@@ -1,0 +1,18 @@
+[package]
+name = "rodin"
+version = "1.0.0"
+edition = "2026"
+description = "Rust Odin protocol implementation for Samsung download mode"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+libc = "0.2"
+tar = "0.4"
+lz4_flex = "0.11"
+thiserror = "1"
+twox-hash = "1.6"
+md-5 = "0.7"
+
+[[bin]]
+name = "rodin"
+path = "src/main.rs"
