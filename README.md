@@ -1,6 +1,6 @@
 # rodin — Rust Odin Protocol Implementation
 
-A Rust implementation of the Samsung Odin/LOKE download mode protocol. Based on [Thor](https://github.com/TheAirBlow/Thor) (C#) and [odin4](https://github.com/sdrausty/odin4) (C), with full feature parity and additional capabilities.
+A Rust implementation of the Samsung Odin/LOKE download mode protocol. Based on [Thor](https://github.com/Samsung-Loki/Thor) (C#) and [odin4](https://github.com/Adrilaw/OdinV4) (C), with full feature parity and additional capabilities.
 
 ## Overview
 
